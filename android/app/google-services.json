@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "612986885813",
+    "project_id": "antoine-465e8",
+    "storage_bucket": "antoine-465e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612986885813:android:6f1ea9468269dcd2de50fc",
+        "android_client_info": {
+          "package_name": "com.grey_house.lucie"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612986885813-b7v1lthpf41khhtnlgpk9m5fovsg1h6q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdM6u3PWNZQcqj_j_TatjB9wKMxX14gUg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612986885813-b7v1lthpf41khhtnlgpk9m5fovsg1h6q.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "612986885813-kgk9v1n6d4ekenr537v13efnhptcbos6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.greyhouse.lucie"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
